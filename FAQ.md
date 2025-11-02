@@ -16,7 +16,7 @@ Yes. It’s client‑side only, so you can join any server without issues.
 Not supported. Use Sodium instead for compatibility.
 
 ### Where do I report bugs?
-Open an issue on [GitHub Issues](../../issues) with logs and steps to reproduce.
+Open an issue on [GitHub Issues](https://github.com/ArushAnish/fastpath/issues) with logs and steps to reproduce.
 
 ### Does it affect gameplay?
 No. Fastpath only changes how chunks are rebuilt internally — gameplay remains vanilla.
